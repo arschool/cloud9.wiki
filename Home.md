@@ -1,1 +1,3 @@
-Welcome to the cloud9 wiki!
+# cloud9（クラウドナイン）について
+ArSchoolでは、プロジェクトでの開発を、cloud9というサイトで行います。  
+このページではその使い方を説明します。
